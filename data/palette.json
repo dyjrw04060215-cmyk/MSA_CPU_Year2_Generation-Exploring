@@ -1,0 +1,10 @@
+[
+  { "id": 1, "code": "RES", "name": "住宅", "en": "Housing", "hex": "#F5CD78" },
+  { "id": 2, "code": "RET", "name": "商业餐饮", "en": "Retail & food", "hex": "#E54B35" },
+  { "id": 3, "code": "COM", "name": "社区服务", "en": "Community", "hex": "#2566C2" },
+  { "id": 4, "code": "EDU", "name": "学校教育", "en": "Education", "hex": "#9047BD" },
+  { "id": 5, "code": "SHR", "name": "住户共享", "en": "Residents' common rooms", "hex": "#009B89" },
+  { "id": 6, "code": "LOG", "name": "后勤服务", "en": "Servicing", "hex": "#47576D" },
+  { "id": 7, "code": "WRK", "name": "工作室与办公", "en": "Studios & offices", "hex": "#95633B" },
+  { "id": 8, "code": "CIV", "name": "文体活动", "en": "Culture & sport", "hex": "#C74888" }
+]
